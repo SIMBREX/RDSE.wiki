@@ -1,4 +1,3 @@
-## How to use
 * Create an object of class `RDSE`:
 ```java
   RDSE n = new RDSE();
